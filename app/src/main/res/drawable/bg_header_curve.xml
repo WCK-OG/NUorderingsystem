@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="150dp"
+    android:viewportWidth="360"
+    android:viewportHeight="300">
+
+    <!-- Golden yellow curved border -->
+    <path
+        android:fillColor="@color/nu_gold"
+        android:pathData="M0,0 L360,0 L360,160 Q180,436 0,160 Z" />
+
+    <!-- Deep navy curved header fill -->
+    <path
+        android:fillColor="@color/nu_navy"
+        android:pathData="M0,0 L360,0 L360,148 Q180,424 0,148 Z" />
+</vector>

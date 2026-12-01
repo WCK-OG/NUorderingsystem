@@ -97,7 +97,7 @@
             android:textColorHint="#1A1A1A"
             android:textSize="18sp" />
 
-        <com.google.android.material.button.MaterialButton
+        <Button
             android:id="@+id/Loginbtn"
             android:layout_width="match_parent"
             android:layout_height="52dp"
