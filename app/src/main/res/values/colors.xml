@@ -2,4 +2,7 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="nu_navy">#FF070C4A</color>
+    <color name="nu_gold">#FFFFD600</color>
+    <color name="login_purple">#FF9245CC</color>
 </resources>

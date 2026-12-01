@@ -1,4 +1,8 @@
 <resources>
     <string name="app_name">NUorderingsystem</string>
     <string name="nu_ordering_system">NU Ordering System</string>
+    <string name="welcome_login_prompt">Welcome! Please login to continue</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
 </resources>

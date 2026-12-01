@@ -1,61 +1,116 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@drawable/bg_login_gradient"
+    android:orientation="vertical"
+    android:weightSum="1"
     tools:context=".MainActivity">
 
     <LinearLayout
-        android:layout_width="0dp"
+        android:id="@+id/headerBackground"
+        android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:gravity="center"
+        android:layout_weight="0.41"
+        android:background="@drawable/bg_header_curve"
+        android:gravity="center_horizontal|bottom"
         android:orientation="vertical"
-        android:paddingBottom="80dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
+        android:paddingBottom="36dp">
 
         <ImageView
             android:id="@+id/imageView"
-            android:layout_width="match_parent"
-            android:layout_height="150dp"
+            android:layout_width="165dp"
+            android:layout_height="165dp"
+            android:contentDescription="@string/nu_ordering_system"
             android:scaleType="fitCenter"
-            app:srcCompat="@drawable/nu_logo_system" />
+            android:src="@drawable/img" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.59"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingTop="20dp">
 
         <TextView
             android:id="@+id/textView"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
             android:text="@string/nu_ordering_system"
-            android:textSize="20sp"
+            android:textColor="@color/black"
+            android:textSize="18sp"
             android:textStyle="bold" />
+
         <TextView
+            android:id="@+id/welcomeTextView"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="Welcome! Please login to continue"
-            android:textSize="20sp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="16dp"
+            android:gravity="center"
+            android:text="@string/welcome_login_prompt"
+            android:textColor="@color/black"
+            android:textSize="18sp"
             android:textStyle="bold" />
+
         <EditText
             android:id="@+id/Usernameedt"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_margin="50dp"
-            android:hint="Username" />
+            android:layout_marginStart="68dp"
+            android:layout_marginTop="36dp"
+            android:layout_marginEnd="68dp"
+            android:autofillHints="username"
+            android:background="@drawable/bg_edittext_underline"
+            android:hint="@string/username_hint"
+            android:inputType="text"
+            android:paddingStart="2dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="2dp"
+            android:paddingBottom="8dp"
+            android:textColor="@color/black"
+            android:textColorHint="#1A1A1A"
+            android:textSize="18sp" />
+
         <EditText
             android:id="@+id/Passwordedt"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_margin="12dp"
-            android:hint="Password" />
-        <Button
+            android:layout_marginStart="68dp"
+            android:layout_marginTop="28dp"
+            android:layout_marginEnd="68dp"
+            android:autofillHints="password"
+            android:background="@drawable/bg_edittext_underline"
+            android:hint="@string/password_hint"
+            android:inputType="textPassword"
+            android:paddingStart="2dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="2dp"
+            android:paddingBottom="8dp"
+            android:textColor="@color/black"
+            android:textColorHint="#1A1A1A"
+            android:textSize="18sp" />
+
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/Loginbtn"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Login"/>
+            android:layout_height="52dp"
+            android:layout_marginStart="78dp"
+            android:layout_marginTop="44dp"
+            android:layout_marginEnd="78dp"
+            android:text="@string/login_button"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="17sp"
+            app:backgroundTint="@color/login_purple"
+            app:cornerRadius="26dp" />
+
     </LinearLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>
+
+</LinearLayout>
