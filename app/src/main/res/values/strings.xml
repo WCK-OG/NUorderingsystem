@@ -5,4 +5,16 @@
     <string name="username_hint">Username</string>
     <string name="password_hint">Password</string>
     <string name="login_button">Login</string>
+    <string name="welcome_student">Welcome, student!</string>
+    <string name="item_acrylic_painting">Acrylic Painting Set\n• ₱370</string>
+    <string name="item_canvas">Canvas\n• ₱500</string>
+    <string name="item_polymer_clay">Polymer Clay\n• ₱385</string>
+    <string name="desc_acrylic_painting">Acrylic Painting Set</string>
+    <string name="desc_canvas">Canvas</string>
+    <string name="desc_polymer_clay">Polymer Clay</string>
+    <string name="view_order_button">VIEW ORDER</string>
+    <string name="order_summary_title">Order Summary</string>
+    <string name="order_details_label">Details</string>
+    <string name="selected_product_image">Selected product image</string>
+    <string name="share_order_button">SHARE ORDER</string>
 </resources>
