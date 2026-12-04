@@ -176,6 +176,14 @@
                 app:backgroundTint="@color/dashboard_navy"
                 app:cornerRadius="20dp" />
 
+            <Button
+                android:id="@+id/Logoutbtn"
+                android:layout_width="220dp"
+                android:layout_height="60dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="24dp"
+                android:text="LOGOUT" />
+
         </LinearLayout>
     </ScrollView>
 

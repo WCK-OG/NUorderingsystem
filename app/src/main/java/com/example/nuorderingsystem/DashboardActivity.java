@@ -21,6 +21,7 @@ public class DashboardActivity extends AppCompatActivity {
         TextView txtwelcome = findViewById(R.id.txtwelcome);
         RadioGroup rgItems = findViewById(R.id.rgItems);
         Button btnvieworder = findViewById(R.id.btnvieworder);
+        Button Logoutbtn = findViewById(R.id.Logoutbtn);
 
         String username = getIntent().getStringExtra("username");
         if (username == null || username.isEmpty()) {
@@ -57,6 +58,10 @@ public class DashboardActivity extends AppCompatActivity {
             intent.putExtra("productName", productName);
             intent.putExtra("productPrice", productPrice);
             intent.putExtra("productImage", productImage);
+            startActivity(intent);
+        });
+        Logoutbtn.setOnClickListener(view -> {
+            Intent intent = new Intent(DashboardActivity.this, MainActivity.class);
             startActivity(intent);
         });
     }
